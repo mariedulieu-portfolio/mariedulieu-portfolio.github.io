@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="fr" class="intro-on">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marie Dulieu — Directrice artistique · Signalétique &amp; déploiement de supports de marque</title>
+  <meta name="description" content="Portfolio de Marie Dulieu, directrice artistique : signalétique, enseigne, covering et déploiement de supports de marque, de la conception à la fabrication. Candidature Responsable déploiement Look et Signalétique — Alpes 2030.">
+  <meta name="theme-color" content="#1b4f9f">
+  <link rel="preload" href="assets/img/JO-HomePage.jpg" as="image">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    /* Pas d'intro si déjà vue pendant cette session, ou si on arrive sur une ancre (ex. #portfolio). */
+    (function () {
+      var seen = false;
+      try { seen = sessionStorage.getItem('introSeen') === '1'; } catch (e) {}
+      if (seen || location.hash) {
+        document.documentElement.classList.remove('intro-on');
+        document.documentElement.classList.add('ready', 'no-intro');
+      }
+    })();
+  </script>
+</head>
+<body>
+
+<!-- ============ INTRO : logos tracés dans la neige + skieurs vus du dessus ============ -->
+<div id="intro" aria-label="Introduction">
+  <div id="introStage">
+    <img id="introImg" src="assets/img/JO-HomePage.jpg" alt="Logos Alpes 2030 tracés dans la neige, vus du dessus" width="1920" height="1080">
+    <canvas id="introCanvas" aria-hidden="true"></canvas>
+  </div>
+  <div class="intro-ui">
+    <p class="intro-name"><span class="script">Marie</span> <strong>Dulieu</strong></p>
+    <p class="intro-role">Candidature · Responsable déploiement Look &amp; Signalétique</p>
+    <button id="introEnter" class="btn btn-primary" type="button">Entrer <span aria-hidden="true">→</span></button>
+  </div>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="siteHeader">
+  <a class="brand" href="#apropos" aria-label="Marie Dulieu — accueil">
+    <span class="script">Marie</span><span class="brand-name">Dulieu</span>
+  </a>
+  <nav class="nav" aria-label="Navigation principale">
+    <a href="#apropos" class="nav-link" data-section="apropos">À propos</a>
+    <a href="#portfolio" class="nav-link nav-cta" data-section="portfolio">Portfolio</a>
+    <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ============ 1. À PROPOS — récap CV ============ -->
+  <section id="apropos" class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-stage">
+
+      <div class="hero-panel">
+        <p class="sticker sticker-grad reveal">Candidature · Alpes 2030</p>
+        <h1 id="heroTitle" class="hero-name reveal">
+          <span class="script">Marie</span>
+          <span class="chunk">Dulieu</span>
+        </h1>
+        <p class="hero-role reveal"><span>Directrice artistique</span><span>Signalétique et déploiement de supports de marque</span></p>
+        <p class="hero-bio reveal">
+          Directrice artistique, <strong>4 ans d'expérience en signalétique, enseigne et covering</strong>, de la conception à la fabrication.
+          À la tête du pôle graphique de Clap Agency : déploiement d'identités visuelles sur des supports physiques, préparation des fichiers de production,
+          coordination des fournisseurs et suivi des commandes jusqu'à la livraison, avec l'unité de production signalétique du groupe.
+          <em>Rigueur, sens du détail et culture du résultat.</em>
+        </p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary" href="#portfolio">Voir le portfolio <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="#contact">Me contacter</a>
+        </div>
+      </div>
+
+      <img class="hero-photo" src="assets/img/marie-hockey.webp" alt="Marie Dulieu, sa crosse de hockey sur l'épaule" width="1200" height="826">
+
+      <aside class="hero-side" aria-label="Compétences clés et passions">
+        <ul class="tags tags-skills" aria-label="Compétences">
+          <li style="--r:-3deg">Graphisme</li>
+          <li style="--r:2deg">Gestion</li>
+          <li style="--r:-2deg">Signalétique</li>
+          <li style="--r:3deg">Marquage</li>
+          <li style="--r:-1deg">Direction artistique</li>
+        </ul>
+        <ul class="tags tags-passions" aria-label="Passions">
+          <li style="--r:-4deg">Dessin</li>
+          <li style="--r:3deg">Littérature</li>
+          <li style="--r:-2deg">Cinéma</li>
+          <li style="--r:4deg">Hockey</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ Compétences clés ============ -->
+  <section id="competences" class="section" aria-labelledby="compTitle">
+    <div class="container">
+      <div class="section-head">
+      <p class="eyebrow reveal">Ce que j'apporte au poste</p>
+      <h2 id="compTitle" class="sticker sticker-grad sticker-lg reveal">Look &amp; signalétique : du fichier au terrain</h2>
+      <p class="lead reveal">Faire vivre une identité visuelle sur des supports physiques, c'est autant de la direction artistique que de la rigueur de production et de la coordination. Voici ce parcours, étape par étape, illustré à chaque fois par un projet réel.</p>
+      </div>
+
+      <div class="route">
+        <p class="route-tag route-start reveal"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 3h12l6 6v20H8V3Z"/><path d="M20 3v6h6"/></svg>Le fichier</p>
+
+        <ol class="route-steps">
+          <li class="step reveal">
+            <div class="step-text">
+              <span class="step-kicker">Étape 01</span>
+              <h3>Identité &amp; déclinaisons</h3>
+              <p>Traduire une identité visuelle en système déclinable : enseignes, vitrophanies, covering, marquage véhicule et signalétique.</p>
+            </div>
+            <span class="step-mark" aria-hidden="true">01</span>
+            <button type="button" class="step-proof" data-project="Lovelace Graphic Lab">
+              <img src="assets/img/parcours/etape-01.webp" alt="Carnet de recherche du logo Lovelace" loading="lazy" width="640" height="400">
+              <span class="proof-cap"><b>Lovelace Graphic Lab</b> Du carnet de recherche au système graphique <i>Voir le projet →</i></span>
+            </button>
+          </li>
+          <li class="step reveal">
+            <div class="step-text">
+              <span class="step-kicker">Étape 02</span>
+              <h3>Plans techniques &amp; circulation</h3>
+              <p>Plans techniques, gabarits et plans de circulation : la conception de signalétique, comme chez Sign'Al &amp; Vous.</p>
+            </div>
+            <span class="step-mark" aria-hidden="true">02</span>
+            <button type="button" class="step-proof" data-project="Menuiserie Pissavin Aurélien">
+              <img src="assets/img/parcours/etape-02.webp" alt="Plan technique du marquage du véhicule MPA" loading="lazy" width="640" height="400">
+              <span class="proof-cap"><b>Menuiserie Pissavin Aurélien</b> Plan technique du marquage véhicule <i>Voir le projet →</i></span>
+            </button>
+          </li>
+          <li class="step reveal">
+            <div class="step-text">
+              <span class="step-kicker">Étape 03</span>
+              <h3>Fichiers de production &amp; contrôle</h3>
+              <p>Préparation et contrôle des fichiers avant fabrication, pour que ce qui est posé soit fidèle à ce qui est conçu.</p>
+            </div>
+            <span class="step-mark" aria-hidden="true">03</span>
+            <button type="button" class="step-proof" data-project="ORIFF-PL">
+              <img src="assets/img/parcours/etape-03.webp" alt="Intérieur du dépliant formations ORIFF-PL" loading="lazy" width="640" height="400">
+              <span class="proof-cap"><b>ORIFF-PL</b> Dépliant 2 volets prêt à imprimer <i>Voir le projet →</i></span>
+            </button>
+          </li>
+          <li class="step reveal">
+            <div class="step-text">
+              <span class="step-kicker">Étape 04</span>
+              <h3>Fabrication &amp; fournisseurs</h3>
+              <p>Coordination avec SeenUp, unité de production signalétique, et préparation des devis, du brief à la fabrication.</p>
+            </div>
+            <span class="step-mark" aria-hidden="true">04</span>
+            <button type="button" class="step-proof" data-project="Shoyu">
+              <img src="assets/img/parcours/etape-04.webp" alt="Flyers Shoyu" loading="lazy" width="640" height="400">
+              <span class="proof-cap"><b>Shoyu</b> Flyers, du fichier à l'impression <i>Voir le projet →</i></span>
+            </button>
+          </li>
+          <li class="step reveal">
+            <div class="step-text">
+              <span class="step-kicker">Étape 05</span>
+              <h3>Commandes, planning &amp; délais</h3>
+              <p>Suivi des commandes, du planning et des fournisseurs jusqu'à la livraison, sur des dispositifs multi-supports.</p>
+            </div>
+            <span class="step-mark" aria-hidden="true">05</span>
+            <button type="button" class="step-proof" data-project="KOSO SHOW">
+              <img src="assets/img/parcours/etape-05.webp" alt="Affichage urbain et façade habillée pour le KOSO SHOW" loading="lazy" width="640" height="400">
+              <span class="proof-cap"><b>KOSO SHOW</b> Un événement, des dizaines de supports <i>Voir le projet →</i></span>
+            </button>
+          </li>
+          <li class="step reveal">
+            <div class="step-text">
+              <span class="step-kicker">Étape 06</span>
+              <h3>Pose &amp; terrain</h3>
+              <p>Coordination avec les équipes de pose et contrôle du rendu sur place : le support, à sa place, à l'heure.</p>
+            </div>
+            <span class="step-mark" aria-hidden="true">06</span>
+            <button type="button" class="step-proof" data-project="Menuiserie Pissavin Aurélien">
+              <img src="assets/img/parcours/etape-06.webp" alt="Véhicule MPA floqué" loading="lazy" width="640" height="400">
+              <span class="proof-cap"><b>Menuiserie Pissavin Aurélien</b> Le véhicule floqué, sur la route <i>Voir le projet →</i></span>
+            </button>
+          </li>
+        </ol>
+
+        <p class="route-tag route-finish reveal"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 29V4"/><path d="M7 5h17l-4 5 4 5H7"/></svg>Le terrain</p>
+
+        <div class="route-band reveal">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="11" cy="11" r="4"/><circle cx="22" cy="12" r="3.5"/><path d="M3 27c0-5 3.5-8 8-8s8 3 8 8M19 20c1-.6 2-.8 3-.8 4 0 7 2.6 7 7.8"/></svg>
+          <p><b>Tout au long du parcours : management &amp; relation client.</b> Direction du pôle graphique, répartition des projets, suivi des délais, validation des livrables et présentation aux clients.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Sports d'hiver / Alpes 2030 ============ -->
+  <section id="hiver" class="section" aria-labelledby="hiverTitle">
+    <div class="container hiver">
+      <div class="hiver-text">
+        <p class="eyebrow reveal">Pourquoi les Jeux d'hiver</p>
+        <h2 id="hiverTitle" class="sticker sticker-blue sticker-lg reveal">Sur la glace, comme au bureau</h2>
+        <p class="reveal">Joueuse de <strong>hockey sur glace</strong> : les sports d'hiver, leur rythme, leurs lieux et leur public me sont familiers. Signaliser des Jeux d'hiver, c'est mettre mon métier au service d'un univers que j'aime.</p>
+        <p class="reveal">Les Jeux Olympiques et Paralympiques d'hiver Alpes 2030 demandent une identité qui tienne sur des centaines de supports et de sites, lisible par tous, au bon endroit et à l'heure. C'est exactement le terrain où mettre à profit rigueur de production et œil de directrice artistique.</p>
+        <a class="btn btn-primary reveal" href="#contact">Parlons-en <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hiver-logos reveal" aria-hidden="true">
+        <img src="assets/img/2030_Winter_Olympics_logo.svg" alt="" loading="lazy">
+        <img src="assets/img/2030_Winter_Paralympics_logo.svg" alt="" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 2. PORTFOLIO ============ -->
+  <section id="portfolio" class="section portfolio" aria-labelledby="portfolioTitle">
+    <div class="container">
+      <p class="eyebrow eyebrow-light reveal">Identité · Signalétique · Print · Réseaux sociaux · Web</p>
+      <h2 id="portfolioTitle" class="sticker sticker-white sticker-lg reveal">Portfolio</h2>
+      <div class="filters reveal" id="filters" role="group" aria-label="Filtrer les projets"></div>
+      <div class="grid" id="projectGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============ 3. CONTACT ============ -->
+  <section id="contact" class="section contact" aria-labelledby="contactTitle">
+    <div class="container contact-card reveal">
+      <div>
+        <h2 id="contactTitle" class="script contact-title">Contact</h2>
+        <p class="contact-lead">Disponible pour échanger sur le poste de <strong>Responsable déploiement Look et Signalétique</strong>.</p>
+      </div>
+      <ul class="contact-list" aria-live="polite">
+        <li><a href="tel:+33679242005"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1l-2.2 2.2Z"/></svg>06 79 24 20 05</a><button type="button" class="copy-btn" data-copy="06 79 24 20 05" aria-label="Copier le numéro" title="Copier le numéro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-2v-2h2V5H9v2H7V5a2 2 0 0 1 2-2ZM5 7h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Zm0 2v10h10V9H5Z"/></svg><span class="copy-ok" aria-hidden="true">Copié !</span></button></li>
+        <li><a href="mailto:marie.dulieu11@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1.5 2 7.5 5.6L19.5 7h-15Z"/></svg>marie.dulieu11@gmail.com</a><button type="button" class="copy-btn" data-copy="marie.dulieu11@gmail.com" aria-label="Copier l'adresse e-mail" title="Copier l'adresse e-mail"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-2v-2h2V5H9v2H7V5a2 2 0 0 1 2-2ZM5 7h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Zm0 2v10h10V9H5Z"/></svg><span class="copy-ok" aria-hidden="true">Copié !</span></button></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p><span class="script">Marie</span> <strong>Dulieu</strong> · Directrice artistique · Signalétique &amp; déploiement de supports de marque</p>
+  <a href="#top-of-page" class="to-top" id="toTop">↑ Haut de page</a>
+</footer>
+
+<!-- ============ Fiche projet (portfolio) ============ -->
+<dialog id="projectModal" class="modal" aria-labelledby="modalTitle">
+  <form method="dialog"><button class="modal-close" aria-label="Fermer">×</button></form>
+  <div class="modal-cover" id="modalCover"></div>
+  <div class="modal-body">
+    <p class="modal-cat" id="modalCat"></p>
+    <h3 id="modalTitle"></h3>
+    <p id="modalDesc"></p>
+    <ul id="modalList" class="modal-list"></ul>
+    <img id="modalFull" class="modal-full" alt="" hidden>
+  </div>
+</dialog>
+
+<script src="js/projects.js"></script>
+<script src="js/intro.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
