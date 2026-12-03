@@ -509,3 +509,12 @@ h1, h2, h3, .sticker, .step-text h3, .project-title { text-wrap: balance; }
   .copy-btn { width: 2.9rem; height: 2.9rem; }
   .copy-btn svg { width: 18px; height: 18px; }
 }
+
+/* Intro sur écran vertical : carte plus compacte, posée sous le logo paralympique */
+@media (max-aspect-ratio: 9/10) {
+  .intro-ui { bottom: .7rem; padding: .5rem 1rem .65rem; gap: .25rem; }
+  .intro-name { font-size: 1.15rem; }
+  .intro-name .script { font-size: 1.9rem; }
+  .intro-role { font-size: .66rem; letter-spacing: .08em; }
+  #introEnter { margin-top: .15rem; padding: .55rem 1.3rem; font-size: .85rem; }
+}

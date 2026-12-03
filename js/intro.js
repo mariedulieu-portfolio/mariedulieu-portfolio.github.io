@@ -10,8 +10,11 @@
   var intro = document.getElementById('intro');
   if (!intro || root.classList.contains('no-intro')) return;
 
-  var W = 1920, H = 1080;
-  var SC = 0.5; // taille des skieurs (1 = grands)
+  // Écran en hauteur (mobile) : image verticale 1080 x 1920, avec ses propres trajectoires.
+  // Même condition que le <source> de l'image dans index.html.
+  var PORTRAIT = window.matchMedia('(max-aspect-ratio: 9/10)').matches;
+  var W = PORTRAIT ? 1080 : 1920, H = PORTRAIT ? 1920 : 1080;
+  var SC = PORTRAIT ? 0.6 : 0.5; // taille des skieurs (1 = grands)
   var stage = document.getElementById('introStage');
   var cv = document.getElementById('introCanvas');
   var ctx = cv.getContext('2d');
@@ -29,7 +32,7 @@
   var k = 1; // pixels canvas par pixel image
   function layout() {
     var vw = window.innerWidth, vh = window.innerHeight;
-    var portrait = vw / vh < 0.9;
+    var portrait = !PORTRAIT && vw / vh < 0.9; // image paysage sur écran vertical (rotation) : en largeur
     var s = portrait ? vw / W : Math.max(vw / W, vh / H);
     var w = W * s, h = H * s;
     stage.style.left = (vw - w) / 2 + 'px';
@@ -62,6 +65,23 @@
     [[-140, -60], [400, 260], [900, 340], [1010, 570], [1500, 610], [1800, 900], [2100, 1160]],
     // 7. remontée entre les deux logos
     [[900, 1230], [830, 900], [960, 700], [880, 480], [1010, 300], [880, 90], [820, -140]]
+  ];
+  // trajectoires de l'image verticale (repère 1080 x 1920) : logo olympique en haut, paralympique en bas
+  if (PORTRAIT) PATHS = [
+    // 1. descente en slalom autour de la pyramide
+    [[-120, 60], [250, 200], [300, 420], [160, 560], [300, 700], [250, 860], [-120, 980]],
+    // 2. de la droite, autour du haut de la pyramide puis des anneaux
+    [[1200, 120], [850, 260], [780, 480], [920, 620], [760, 780], [880, 900], [1200, 1000]],
+    // 3. traversée sur « ALPES 2030 » (olympique)
+    [[-140, 500], [250, 470], [540, 560], [830, 470], [1220, 530]],
+    // 4. boucle autour des anneaux
+    [[-140, 820], [300, 780], [540, 820], [760, 700], [900, 780], [700, 880], [400, 900], [300, 1100], [-140, 1180]],
+    // 5. slalom à travers le logo paralympique
+    [[1220, 900], [880, 1000], [760, 1180], [920, 1300], [700, 1450], [880, 1600], [640, 1780], [700, 2050]],
+    // 6. longue descente côté gauche
+    [[400, -140], [250, 300], [150, 900], [260, 1200], [200, 1450], [380, 1600], [300, 2050]],
+    // 7. remontée au centre, entre les deux logos
+    [[560, 2060], [420, 1700], [640, 1560], [470, 1380], [560, 1130], [500, 880], [560, 600], [520, -140]]
   ];
   var SKIERS = [
     { delay: 0.0, speed: 430, suit: '#ee3124', skis: '#12327c', helmet: '#ffffff' },

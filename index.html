@@ -6,7 +6,8 @@
   <title>Marie Dulieu — Directrice artistique · Signalétique &amp; déploiement de supports de marque</title>
   <meta name="description" content="Portfolio de Marie Dulieu, directrice artistique : signalétique, enseigne, covering et déploiement de supports de marque, de la conception à la fabrication. Candidature Responsable déploiement Look et Signalétique — Alpes 2030.">
   <meta name="theme-color" content="#1b4f9f">
-  <link rel="preload" href="assets/img/JO-HomePage.jpg" as="image">
+  <link rel="preload" href="assets/img/JO-HomePage.jpg" as="image" media="(min-aspect-ratio: 9/10)">
+  <link rel="preload" href="assets/img/JO-HomePage-mobile.webp" as="image" media="(max-aspect-ratio: 9/10)">
   <link rel="stylesheet" href="css/style.css">
   <script>
     /* Pas d'intro si déjà vue pendant cette session, ou si on arrive sur une ancre (ex. #portfolio). */
@@ -25,7 +26,10 @@
 <!-- ============ INTRO : logos tracés dans la neige + skieurs vus du dessus ============ -->
 <div id="intro" aria-label="Introduction">
   <div id="introStage">
-    <img id="introImg" src="assets/img/JO-HomePage.jpg" alt="Logos Alpes 2030 tracés dans la neige, vus du dessus" width="1920" height="1080">
+    <picture>
+      <source media="(max-aspect-ratio: 9/10)" srcset="assets/img/JO-HomePage-mobile.webp" width="1080" height="1920">
+      <img id="introImg" src="assets/img/JO-HomePage.jpg" alt="Logos Alpes 2030 tracés dans la neige, vus du dessus" width="1920" height="1080">
+    </picture>
     <canvas id="introCanvas" aria-hidden="true"></canvas>
   </div>
   <div class="intro-ui">
