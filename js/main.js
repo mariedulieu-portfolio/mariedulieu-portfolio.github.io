@@ -105,8 +105,10 @@
     document.getElementById('modalCover').hidden = !!p.full;
     var full = document.getElementById('modalFull');
     full.hidden = !p.full; if (p.full) { full.src = p.full; full.alt = p.title + ' — visuel complet'; }
-    modal.classList.toggle('modal-tall', !!p.full); modal.scrollTop = 0;
+    modal.classList.toggle('modal-tall', !!p.full);
     if (typeof modal.showModal === 'function') modal.showModal(); else modal.setAttribute('open', '');
+    // à remettre en haut APRÈS l'ouverture : une fiche fermée ignore scrollTop
+    modal.scrollTop = 0;
   }
   modal.addEventListener('click', function (e) { if (e.target === modal) modal.close(); }); // clic sur le fond
 })();
