@@ -18,6 +18,16 @@ window.PORTFOLIO_ICONS = {
 
 window.PORTFOLIO_PROJECTS = [
   {
+    title: "Les Volcanes",
+    categories: ["Identité visuelle", "Signalétique", "Print"],
+    subtitle: "Identité d’une équipe de hockey féminin",
+    color: "#7a1230",
+    image: "assets/img/projets/volcanes-cover.webp",
+    full: "assets/img/projets/volcanes.webp",
+    description: "Identité visuelle d’une équipe de hockey féminin d’Auvergne : emblème de la Vouivre, dragon mêlant le feu du volcan et l’eau de la glace, déclinée sur les maillots et l’équipement, la glace, le palet, les goodies et les supports de communication.",
+    details: ["Identité visuelle", "Emblème", "Maillots & équipement", "Marquage de la glace", "Goodies"]
+  },
+  {
     title: "Shoyu",
     categories: ["Identité visuelle", "Signalétique", "Print", "Réseaux sociaux"],
     subtitle: "Gastronomie japonaise à emporter",
