@@ -412,6 +412,8 @@ html:not(.ready) .hero .reveal { opacity: 0; }
 .modal-tall { width: min(1200px, calc(100% - 2rem)); }
 .modal-full { width: 100%; height: auto; display: block; margin-top: 1.4rem; border-radius: 10px; box-shadow: 0 20px 40px -24px rgba(12,35,88,.6); }
 .modal-full[hidden] { display: none; }
+.modal-full + .modal-full-extra, .modal-full-extra + .modal-full-extra { margin-top: -0.6rem !important; border-top-left-radius: 0; border-top-right-radius: 0; }
+.modal-full:has(+ .modal-full-extra) { border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
 .modal-cover[hidden] { display: none; }
 .modal-tall .modal-body { padding-top: 3.2rem; }
 

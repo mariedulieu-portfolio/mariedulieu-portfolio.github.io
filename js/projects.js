@@ -28,6 +28,16 @@ window.PORTFOLIO_PROJECTS = [
     details: ["Identité visuelle", "Emblème", "Maillots & équipement", "Marquage de la glace", "Goodies"]
   },
   {
+    title: "Nova Bâtiment",
+    categories: ["Identité visuelle", "Print", "Web"],
+    subtitle: "Charte graphique d’une marque de produits pour le BTP",
+    color: "#11483a",
+    image: "assets/img/projets/nova-cover.webp",
+    full: ["assets/img/projets/nova.webp", "assets/img/projets/nova-2.webp"],
+    description: "Identité visuelle et charte graphique complète de NOVA Bâtiment, gamme de produits de nettoyage professionnels pour le bâtiment : logo et construction, déclinaisons et icône, typographies, colorimétrie, iconographie, règles d’usage, puis application au packaging, à la papeterie, au textile et au site web.",
+    details: ["Charte graphique", "Logo & déclinaisons", "Iconographie", "Packaging", "Papeterie & web"]
+  },
+  {
     title: "Shoyu",
     categories: ["Identité visuelle", "Signalétique", "Print", "Réseaux sociaux"],
     subtitle: "Gastronomie japonaise à emporter",

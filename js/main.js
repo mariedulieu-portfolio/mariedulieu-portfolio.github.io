@@ -103,8 +103,16 @@
     document.getElementById('modalDesc').textContent = p.description || '';
     document.getElementById('modalList').innerHTML = (p.details || []).map(function (d) { return '<li>' + esc(d) + '</li>'; }).join('');
     document.getElementById('modalCover').hidden = !!p.full;
+    // `full` : une image, ou une liste d'images affichées à la suite
+    var fulls = p.full ? [].concat(p.full) : [];
     var full = document.getElementById('modalFull');
-    full.hidden = !p.full; if (p.full) { full.src = p.full; full.alt = p.title + ' — visuel complet'; }
+    full.hidden = !fulls.length; if (fulls.length) { full.src = fulls[0]; full.alt = p.title + ' — visuel complet'; }
+    [].forEach.call(document.querySelectorAll('.modal-full-extra'), function (el) { el.remove(); });
+    fulls.slice(1).forEach(function (src, k) {
+      var im = document.createElement('img');
+      im.className = 'modal-full modal-full-extra'; im.src = src; im.alt = p.title + ' — visuel complet ' + (k + 2);
+      full.parentNode.insertBefore(im, (document.querySelectorAll('.modal-full-extra').length ? document.querySelectorAll('.modal-full-extra')[document.querySelectorAll('.modal-full-extra').length-1] : full).nextSibling);
+    });
     modal.classList.toggle('modal-tall', !!p.full);
     if (typeof modal.showModal === 'function') modal.showModal(); else modal.setAttribute('open', '');
     // à remettre en haut APRÈS l'ouverture : une fiche fermée ignore scrollTop
